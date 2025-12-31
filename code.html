@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SEZERANO ALPHA - Student Registration</title>
+    <link rel="stylesheet" href="maker.js">
+</head>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    background: rgb(115, 164, 140);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    border: 40px;
+}
+
+.container {
+    background: rgb(115, 89, 132);
+    padding: 20px;
+    width: 350px;
+    border-radius: 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.field {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 8px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+</style>
+<body>
+
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form id="regForm">
+        <div class="field">
+            <label>Full Name</label>
+            <input type="text" id="name">
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>Email</label>
+            <input type="email" id="email">
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>Password</label>
+            <input type="password" id="password">
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>Phone Number</label>
+            <input type="text" id="phone">
+            <small class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>Course</label>
+            <input type="text" id="course">
+            <small class="error"></small>
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+<script src="script.js"></script>''
+</body>
+</html>
