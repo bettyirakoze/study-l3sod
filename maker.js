@@ -48,3 +48,14 @@ function showError(input, message) {
 function clearErrors() {
     document.querySelectorAll(".error").forEach(e => e.innerText = "");
 }
+const addBtn = document.getElementById("addFieldBtn");
+const extraFields = document.getElementById("extraFields");
+
+addBtn.addEventListener("click", () => {
+  const input = document.createElement("input");
+  input.type = "text";
+  input.placeholder = "Extra information";
+  input.required = true;
+
+  extraFields.appendChild(input);
+})
